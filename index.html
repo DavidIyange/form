@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notech Class</title>
+    <style>
+        * {
+            font-family: sans-serif;
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .header {
+            display: flex;
+            gap: 750px;
+            align-items: center;
+            padding: 20px;
+            background-color: rgba(181, 121, 238, 0.911);
+        }
+
+        .header h1 {
+            color: aliceblue;
+        }
+
+        .logo img {
+            height: 150px;
+            width: auto;
+        }
+
+
+        .hero {
+            padding: 20px;
+
+        }
+
+        .group {
+            padding-top: 10px;
+
+        }
+
+        .group h1 {
+            border: solid;
+            background-color: rgba(181, 121, 238, 0.911);
+            color: azure;
+            width: fit-content;
+            border-radius: 9px;
+        }
+
+        textarea {
+            display: block;
+            width: 100%;
+            height: 72px;
+            margin-top: 12px;
+            border: 1px solid;
+            border-radius: 14px;
+            background: transparent;
+            padding: 10px 14px;
+            font: inherit;
+            font-size: 13px;
+            resize: vertical;
+
+        }
+
+        .group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+
+        }
+
+        .info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .info label {
+            width: 180px;
+            padding-left: 20px;
+        }
+
+        .info input {
+            flex: 1;
+            max-width: 600px;
+            height: 26px;
+            border: 1px solid;
+            border-radius: 14px;
+        }
+
+        .info form {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .info form label {
+            width: 180px;
+            flex-shrink: 0;
+        }
+
+        .info form input {
+            flex: 1;
+            max-width: 600px;
+            height: 24px;
+            border: 1px solid;
+            border-radius: 12px;
+            background: transparent;
+            padding: 0 12px;
+        }
+
+        .about {
+            display: flex;
+            padding: 10px 5px 5px 0;
+            justify-content: space-between;
+        }
+
+        .hero p {
+            padding-top: 8px;
+        }
+
+        .add {
+            padding-top: 20px;
+        }
+
+        @media (max-width: 767px) {
+
+  .hero {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 18px;
+    padding: 6px 20px;
+    max-width: 100%;
+  }
+
+  /* Label above input instead of beside it */
+  .info form {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .info form label {
+    width: 100%;
+  }
+
+  .info form input {
+    width: 100%;
+    max-width: none;
+  }
+
+  /* Radio options stack in a column */
+  .about {
+    flex-direction: column;
+    gap: 12px;
+    justify-content: flex-start;
+  }
+
+  textarea {
+    width: 100%;
+    height: 100px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  h1 { font-size: 16px; }
+  .hero { padding: 12px; }
+}
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Web Design Form</h1>
+        <div class="logo">
+            <img src="C:\Users\HP\Desktop\Web Development\My_Learning_Exercise\eg_logo.png">
+        </div>
+    </header>
+
+    <!--Main Section-->
+
+    <main class="hero">
+        <div class="date">
+            <label for="date">Date</label>
+            <input type="date" name id="date" required placeholder="" required min="12">
+        </div>
+
+        <div class="group">
+            <h1>Personal Information</h1>
+
+            <div class="info">
+                <form action>
+                    <label for="surname"> Full Name</label>
+                    <input type="text" name id="surname" required min="10">
+                </form>
+            </div>
+
+            <div class="info">
+                <form action>
+                    <label for="address">Address</label>
+                    <input type="text" name id="address">
+                </form>
+            </div>
+
+            <div class="info">
+                <form action>
+                    <label for="email">Email</label>
+                    <input type="email" name id="email" required placeholder="" required min="12">
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <main class="hero">
+        <div class="group">
+            <h1>Company Information(if appliable):</h1>
+            <div class="info">
+                <form action>
+                    <label for="name"> Company Name</label>
+                    <input type="text" name id="name">
+                </form>
+            </div>
+        </div>
+        <div class="info">
+            <form action>
+                <label for="site">Comapany Website</label>
+                <input type="url" name id="site">
+            </form>
+        </div>
+    </main>
+
+    <main class="hero">
+        <div class="group">
+            <h1>Project Details</h1>
+            <div class="info">
+                <form action>
+                    <label for="type"> Project Type</label>
+                    <input type="text" name id="type">
+                </form>
+            </div>
+
+            <div class="info">
+                <form action>
+                    <label for="work">Scope of Work</label>
+                    <input type="text" name id="work">
+                </form>
+            </div>
+
+            <div class="info">
+                <form action>
+                    <label for="budget">Budget Range</label>
+                    <input type="text" name id="budget">
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <main class="hero">
+        <p>How did you hear about us?</p>
+
+        <div class="about">
+            <label for="search">
+                Search Engine
+                <input type="radio" name="heard" value="search">
+            </label>
+
+            <label for="social">
+                Social Media
+                <input type="radio" name="heard" value="social">
+            </label>
+
+            <label for="referral">
+                Referral
+                <input type="radio" name="heard" value="referral">
+            </label>
+
+            <label for="ad">
+                Advertisement
+                <input type="radio" name="heard" value="ad">
+            </label>
+        </div>
+
+        <div class="add">
+            <label for="comments">Additional Comments or Questions:</label>
+            <textarea id="comments"></textarea>
+            <p>By submitting this form, you agree to our Privacy Policy and Terms of service.</p>
+        </div>
+    </main>
+
+
+</body>
+
+</html>
